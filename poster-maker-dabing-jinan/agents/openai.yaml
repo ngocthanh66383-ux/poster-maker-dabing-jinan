@@ -1,0 +1,4 @@
+interface:
+  display_name: "海报制作.大冰的小屋济南店"
+  short_description: "用参考图确定海报风格，制作艺术字并逐字核对文案，支持局部改稿"
+  default_prompt: "用 $poster-maker-dabing-jinan 制作一张宣传海报，按我给的参考图、文案和交付要求执行。"
